@@ -1,0 +1,37 @@
+[
+  {
+    "name": "fish-speech",
+    "path": "repos/fish-speech",
+    "url": "https://github.com/fishaudio/fish-speech",
+    "branch": "main",
+    "commit": "3dd1f85"
+  },
+  {
+    "name": "MeanVC",
+    "path": "repos/MeanVC",
+    "url": "https://github.com/ASLP-lab/MeanVC.git",
+    "branch": "main",
+    "commit": "b070245"
+  },
+  {
+    "name": "MOSS-TTS",
+    "path": "repos/MOSS-TTS",
+    "url": "https://github.com/OpenMOSS/MOSS-TTS.git",
+    "branch": "main",
+    "commit": "fd7dac7"
+  },
+  {
+    "name": "Qwen3-TTS",
+    "path": "repos/Qwen3-TTS",
+    "url": "https://github.com/QwenLM/Qwen3-TTS",
+    "branch": "main",
+    "commit": "022e286"
+  },
+  {
+    "name": "VoxCPM",
+    "path": "repos/VoxCPM",
+    "url": "https://github.com/OpenBMB/VoxCPM.git",
+    "branch": "main",
+    "commit": "19b6bf7"
+  }
+]
